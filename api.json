@@ -1,22 +1,23 @@
 {
-  "date": "2026-11-28T08:00:15.601Z",
+  "date": "2026-11-30T09:00:26.139Z",
   "coordinates": [
-    28.53,
-    77.25
+    52.31,
+    4.76
   ],
-  "label": "New Delhi",
-  "full_label": "Mandakini Enclave, South, Delhi, South Delhi, Delhi, 110019, India",
+  "label": "Schiphol",
+  "full_label": "BLOEM!, Vertrekpassage, Schiphol, Haarlemmermeer, North Holland, Netherlands, 1118 AX, Netherlands",
   "timezone": {
-    "name": "Asia/Kolkata",
+    "name": "Europe/Amsterdam",
     "countries": [
-      "IN"
+      "NL"
     ],
-    "utcOffset": 330,
-    "utcOffsetStr": "+05:30",
-    "dstOffset": 330,
-    "dstOffsetStr": "+05:30",
-    "aliasOf": null
+    "utcOffset": 60,
+    "utcOffsetStr": "+01:00",
+    "dstOffset": 120,
+    "dstOffsetStr": "+02:00",
+    "aliasOf": "Europe/Brussels",
+    "deprecated": true
   },
-  "country_code": "in",
-  "country_emoji": "🇮🇳"
+  "country_code": "nl",
+  "country_emoji": "🇳🇱"
 }
