@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-22T08:00:27.742Z",
+  "date": "2026-12-24T09:00:22.743Z",
   "coordinates": [
-    19.02,
-    72.84
+    52.08,
+    5.06
   ],
-  "label": "Mumbai",
-  "full_label": "Raobahadur S.K. Bole Marg, Bhavanishankar, Dadar West, G/N Ward, Mumbai Zone 2, Mumbai, Mumbai City District, Maharashtra, 400028, India",
+  "label": "Utrecht",
+  "full_label": "46E, Strijkviertel, Oudenrijn, Vleuten - De Meern, De Meern, Utrecht, Netherlands, 3454 PN, Netherlands",
   "timezone": {
-    "name": "Asia/Kolkata",
+    "name": "Europe/Amsterdam",
     "countries": [
-      "IN"
+      "NL"
     ],
-    "utcOffset": 330,
-    "utcOffsetStr": "+05:30",
-    "dstOffset": 330,
-    "dstOffsetStr": "+05:30",
-    "aliasOf": null
+    "utcOffset": 60,
+    "utcOffsetStr": "+01:00",
+    "dstOffset": 120,
+    "dstOffsetStr": "+02:00",
+    "aliasOf": "Europe/Brussels",
+    "deprecated": true
   },
-  "country_code": "in",
-  "country_emoji": "🇮🇳"
+  "country_code": "nl",
+  "country_emoji": "🇳🇱"
 }
